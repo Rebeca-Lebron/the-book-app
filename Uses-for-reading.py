@@ -23,9 +23,6 @@ class paperbook:
 
 paperbook_list = [] 
 
-if not paperbook_list:
-    print("Error: The book list is empty! Add some books first.")
-else:
 
     user_choice = 99
     
@@ -42,17 +39,42 @@ paperbook4 = paperbook("if you give a mouse a cookie" , 8)
 paperbook5 = paperbook("if you give a mouse a muffin" , 10)
 
 while True:
-    print(" the book app menu")
-    print("view paperbook and total value")
-    print("add a paperbook")
-    print("add more paperbook")
-    print("type 'quit' to end the purchase")
+    print("1. the book app menu")
+    print("2. view paperbook and total value")
+    print("3. add a paperbook")
+    print("4. add more paperbook")
+    print("5. type 'quit' to end the purchase")
 
     choice = input("Choose an option: ").strip().lower()
 
     if choice == 'quit':
         print("thanks for purchasing happy reading")
         break
+
+elif choice == '1':
+    if not paperbooks_list: #check if paperbook list is empty
+        print ("Error: The paperbook list is empty! please add books first.")
+    else:
+        print("this is the current paperbook list")
+        total_value += 0.0
+        for index, paperbook in enmerate (paperbook, start=1):
+            print(f"{index}. {paperbook.name} - ${paperbook.price:.2f}")
+            total_value += paperbook.price # add price up
+        print("-" * 25) 
+        print(f" total paperbook value: {total_value:.2f}")
+
+elif chocie == '2':
+    new_name = input (" enter the new paperbook name ").strip()
+    if not new_name: 
+        print(" paperbook name cannot be empty ")
+        continue
+    
+    new_price_input + input ("Enter the new paperbook's price: ").strip()
+    temp_book = paperbook(new_name, 0)
+    if temp_book.set_price(new_price_input):
+        books.append(paperbook(new_name, temp_book.price))
+
+
 
 
 
