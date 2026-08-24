@@ -25,7 +25,7 @@ for device in all_ereaders_list:
     if device.ownership_status == "Owned":
         device.display_progress()
 
-print("\n=== MY E_READER PURCHASE WISHLIST ===")
+print("=== MY E_READER PURCHASE WISHLIST ===")
 for device in all_ereaders_list:
     if device.ownership_status == "Wishlist":
         device.display_progress()
