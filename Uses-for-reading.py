@@ -10,7 +10,6 @@ class paperbook:
             print("Error: That's not a number!")
             return false
 
-        
         if amount < 0:
             print("Error: A price can't be below zero!")
         elif amount > 2000:
@@ -29,7 +28,7 @@ user_choice = 99
 if user_choice < 1 or user_choice > len(paperbook_list):
     print(f"Error: Choice {user_choice} is invalid. Please pick a number between 1 and {len(paperbook_list)}.")
 else:
-    chosen_book = paperbook_list[user_choice - 1]
+    chosen_book = paperbook_list[user_choice - 15]
     print(f"You selected: {chosen_paperbook.name}")
 
 paperbook1 = paperbook("the odessy", 30)
@@ -52,12 +51,12 @@ while True:
         break
 
     elif choice == '1':
-        if not paperbooks_list:
+        if not 'paperbook':
             print("Error: The paperbook list is empty! please add books first.")
         else:
             print("this is the current paperbook list")
             total_value = 0.0  
-            for index, book in enumerate(paperbooks_list, start=1):
+            for index, book in enumerate(paperbook_list, start=1):
                 print(f"{index}. {book.name} - ${book.price:.2f}")
                 total_value += book.price 
             print("-" * 25) 
@@ -75,6 +74,8 @@ while True:
         
         if temp_book.set_price(new_price_input):
             paperbook_list.append(paperbook(new_name, temp_book.price))
+            print(f" {new_name}' has been added to your purchase!")
+
 
 
 print(f"Original price of book 1: ${paperbook1.price}")
