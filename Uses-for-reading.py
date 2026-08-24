@@ -1,3 +1,6 @@
+from Paperbooks import paperbook
+from Ereader import E_reader
+
 class paperbook:
     def __init__(self, name, price):
         self.name = name
