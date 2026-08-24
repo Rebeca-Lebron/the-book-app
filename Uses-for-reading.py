@@ -1,5 +1,7 @@
 from Paperbooks import paperbook
 from Ereader import E_reader
+from Books import BooksApp
+book_app = BooksApp()
 
 class paperbook:
     def __init__(self, name, price):
