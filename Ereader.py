@@ -6,10 +6,10 @@ class paperbook:
 class E_reader(paperbook):
     def __init__(self, name, device_price, ownership_status):
         super().__init__(name, device_price)
-        self.ownership_status = ownership_status  # "Owned" or "Wishlist"
+        self.ownership_status = ownership_status  
     
     def display_progress(self):
-        status_marker = "[Owned]" if self.ownership_status == "Owned" else "⏳ [Wishlist]"
+        status_marker = "[Owned]" if self.ownership_status == "Owned" else " [Wishlist]"
         print(f"{status_marker} {self.name} — Market Value: ${self.price:.2f}")
 
 device1 = E_reader("Amazon Kindle Basic", 149.00, "Owned")
@@ -29,3 +29,5 @@ print("=== MY E_READER PURCHASE WISHLIST ===")
 for device in all_ereaders_list:
     if device.ownership_status == "Wishlist":
         device.display_progress()
+
+choice == 

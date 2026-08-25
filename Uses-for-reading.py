@@ -67,6 +67,13 @@ while True:
                 total_value += book.price 
             print("-" * 25) 
             print(f" total paperbook value: {total_value:.2f}")
+            price_input = input("Enter book price: ")
+            
+            price_input = price_input.replace("$", "").replace(",", "")
+            
+            if not book_app.validate_positive_number(price_input):
+                continue 
+                 price = float(price_input)
 
     elif choice == '2': 
         new_name = input(" enter the new paperbook name ").strip()
