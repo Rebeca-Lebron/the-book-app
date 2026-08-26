@@ -1,1 +1,3 @@
 # the-book-app
+
+# this app is for you to be able to put your paperbook title, prices how many pages there are and it will give you a report on the book name with price and how much you have read. You can also put the e-readers you own and a wishlist of e-readers you would like to have it will also give you s report on the list you provided it which it already has a list of which e-readers I own or would want as an example which it will also give you a report on depending on the option of the menu you press.
