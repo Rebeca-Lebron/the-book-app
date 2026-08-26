@@ -1,4 +1,5 @@
 class paperbook:
+    #this is kind 1 of the book app it adds an extra step of the blue print where you can add how many pages you have read on your paperbook and give you the progress of it. it will ask you how many pages is in the book will give you a toatl att the end.
     def __init__(self, name, price):
         self.name = name
         self.price = price

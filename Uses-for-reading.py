@@ -4,6 +4,7 @@ from Books import BooksApp
 book_app = BooksApp()
 
 class paperbook:
+# this is the blue print of the book app which you can add paperbooks and there prices to a list and will calucate the total of it and also has code for if you type something that is incorrrect or not valid it will tell you.
     def __init__(self, name, price):
         self.name = name
         self.price = price

@@ -1,4 +1,6 @@
 class BooksApp:
+    #the boss claass that manges all the componets of the book app it gives you a menu of what you can do on the book app how many pages you have read a report it and says error if you type something that doesn't go with the option.
+    #
     def __init__(self):
         self.books = []
 

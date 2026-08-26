@@ -1,4 +1,5 @@
 class paperbook:
+    # this is kind 2 of the book app there is a list of e-readers that I already owned and there is a wishlist of them and you can add e-readers that you already own or want and want to put in your wishlist and it will give you a report when your done playing with it.
     def __init__(self, name, price):
         self.name = name
         self.price = price
